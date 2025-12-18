@@ -1,0 +1,15 @@
+/bin/
+/.settings/
+
+datasets/*
+!datasets/
+!datasets/.gitkeep
+
+results/*
+!results/
+!results/.gitkeep
+
+algorithms/*
+!algorithms/
+!algorithms/.gitkeep
+
