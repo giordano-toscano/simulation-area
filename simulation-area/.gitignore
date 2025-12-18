@@ -9,3 +9,4 @@ algorithms/*
 !algorithms/
 !algorithms/.gitkeep
 
+/results/
